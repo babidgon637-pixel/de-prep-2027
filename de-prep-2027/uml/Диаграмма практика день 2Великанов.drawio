@@ -1,0 +1,137 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="WVDm623iGJ_uHKhYMF5I">
+    <mxGraphModel dx="2446" dy="1148" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Клиент" vertex="1">
+          <mxGeometry height="60" width="30" x="-20" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="40" y="599.5" as="sourcePoint" />
+            <mxPoint x="324" y="599.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="Оплатить курс" vertex="1">
+          <mxGeometry height="60" width="120" x="347" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-11" edge="1" parent="1" source="GhF8tji6rbPQOzR1FXJ7-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GhF8tji6rbPQOzR1FXJ7-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="Записаться на курс" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="Получить сертификат" vertex="1">
+          <mxGeometry height="60" width="120" x="347" y="654" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-10" parent="1" style="whiteSpace=wrap;html=1;fillColor=none;rounded=1;roundedPerimeter=1;" value="Выбрать курс" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="include" vertex="1">
+          <mxGeometry height="30" width="60" x="416" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Уточнить детали" vertex="1">
+          <mxGeometry height="60" width="120" x="347" y="775" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Записать на курс" vertex="1">
+          <mxGeometry height="60" width="120" x="347" y="865" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Вести учёт" vertex="1">
+          <mxGeometry height="60" width="120" x="347" y="955" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Рассылка об изменениях" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="1045" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-19" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="160" y="520" as="sourcePoint" />
+            <mxPoint x="320" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="680" as="sourcePoint" />
+            <mxPoint x="320" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-21" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="1160" as="sourcePoint" />
+            <mxPoint x="160" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="380" as="sourcePoint" />
+            <mxPoint x="320" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-23" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value=" ">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="160" as="sourcePoint" />
+            <mxPoint x="640" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Языковой портал" vertex="1">
+          <mxGeometry height="30" width="300" x="280" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-25" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="160" as="sourcePoint" />
+            <mxPoint x="640" y="1160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GhF8tji6rbPQOzR1FXJ7-27" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="1160" as="sourcePoint" />
+            <mxPoint x="160" y="1160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-v5eN_R4VoouzBiZHs5m-4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" x="-0.0244" as="geometry">
+            <mxPoint x="812.69" y="940.1" as="sourcePoint" />
+            <mxPoint x="560" y="939.91" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-v5eN_R4VoouzBiZHs5m-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="900" as="sourcePoint" />
+            <mxPoint x="480" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-v5eN_R4VoouzBiZHs5m-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="800" as="sourcePoint" />
+            <mxPoint x="480" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-v5eN_R4VoouzBiZHs5m-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="990" as="sourcePoint" />
+            <mxPoint x="480" y="990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-v5eN_R4VoouzBiZHs5m-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="1080" as="sourcePoint" />
+            <mxPoint x="480" y="1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-v5eN_R4VoouzBiZHs5m-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="1080" as="sourcePoint" />
+            <mxPoint x="560" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-v5eN_R4VoouzBiZHs5m-12" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="30" x="830" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="-v5eN_R4VoouzBiZHs5m-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Менеджер&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="815" y="970" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
