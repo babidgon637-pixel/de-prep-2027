@@ -21,6 +21,7 @@ uml/use-case.png
 uml/use-case.svg
 uml/use-case.drawio
 таблица трассировки в отчёте
+https://github.com/babidgon637-pixel/de-prep-2027.git
 
 ## 4. Самооценка
 10 / 10 (самооценка темы)
